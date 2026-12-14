@@ -25,7 +25,7 @@
 
 Требования: Windows 10/11, **Яндекс Музыка для Windows 5.131.0**.
 
-1. Скачай [`dist/YandexMusicMod-v1.1.0.zip`](dist/YandexMusicMod-v1.1.0.zip) и распакуй в любую папку.
+1. Скачай [`YandexMusicMod-v1.1.0.zip`](https://github.com/Kus692007/yandex-music-mod/releases/download/v1.1.0/YandexMusicMod-v1.1.0.zip) (или из [Releases](https://github.com/Kus692007/yandex-music-mod/releases/latest)) и распакуй в любую папку.
 2. Полностью закрой Яндекс Музыку: правый клик по иконке в трее → **«Закрыть приложение»**.
 3. Запусти **«Установить мод.bat»** из распакованной папки.
 4. Если Windows SmartScreen покажет предупреждение (файл без цифровой подписи, собран локально): **«Подробнее» → «Выполнить в любом случае»**.
