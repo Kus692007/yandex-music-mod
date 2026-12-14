@@ -1,0 +1,3 @@
+cc0e7b192a778a865617adc5901e55a6caccd776eb6111a704475dc665d9d2e2  YandexMusicMod-linux-v1.2.0.tar.gz
+972cf8cac9221b660c1021c661ff6be1e5761e400ba3d6b70b65187fc8087bd8  YandexMusicMod-macos-v1.2.0.tar.gz
+87731ca4fb01c8e35b0b0d1bfaa7bd4d31ea6e475f1523d10162fef0d4ef50a7  YandexMusicMod-v1.2.0.zip

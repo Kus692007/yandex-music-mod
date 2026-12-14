@@ -1,6 +1,6 @@
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
-$version = '1.1.0'
+$version = '1.2.0'
 $stage = Join-Path $root "build\YandexMusicMod-v$version"
 $dist = Join-Path $root 'dist'
 $csc = Join-Path $env:WINDIR 'Microsoft.NET\Framework64\v4.0.30319\csc.exe'
