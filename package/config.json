@@ -1,0 +1,9 @@
+{
+  "optimize": true,
+  "hideVisualizer": true,
+  "hideScrollbars": false,
+  "randomBackground": false,
+  "background": "default.jpg",
+  "dim": 0.3,
+  "panelOpacity": 0.5
+}
