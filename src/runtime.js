@@ -1,6 +1,6 @@
-/* YM-MOD START v1.2.0 */
+/* YM-MOD START v1.3.0 */
 (() => {
-  const MOD_VERSION = "1.2.0";
+  const MOD_VERSION = "1.3.0";
   const modElectron = require("electron");
   const modFs = require("node:fs");
   const modPath = require("node:path");

@@ -12,12 +12,12 @@
 
 | Платформа | Статус | Установщик |
 | --- | --- | --- |
-| **Windows 10/11 x64** | ✅ Поддерживается | `YandexMusicMod-v1.2.0.zip` |
-| **Linux x64** (Ubuntu 22.04+/Debian 11+, официальный DEB) | ✅ Поддерживается | `YandexMusicMod-linux-v1.2.0.tar.gz` |
-| **macOS 12+** (Apple Silicon и Intel, universal) | 🧪 Экспериментально | `YandexMusicMod-macos-v1.2.0.tar.gz` |
+| **Windows 10/11 x64** | ✅ Поддерживается | `YandexMusicMod-v1.3.0.zip` |
+| **Linux x64** (Ubuntu 22.04+/Debian 11+, официальный DEB) | ✅ Поддерживается | `YandexMusicMod-linux-v1.3.0.tar.gz` |
+| **macOS 12+** (Apple Silicon и Intel, universal) | 🧪 Экспериментально | `YandexMusicMod-macos-v1.3.0.tar.gz` |
 | **Android** | ❌ Не поддерживается | — |
 
-Поддерживаемая версия Яндекс Музыки: **5.131.0** для Windows/Linux/macOS. На другой версии установщик проверит код и либо аккуратно откажется, либо предупредит.
+Поддерживаемая версия Яндекс Музыки: **5.132.0** (актуальная; совместимо и с 5.131.0) для Windows/Linux/macOS. Установщик проверяет ключевые фрагменты кода и хеши целостности: на неподдерживаемой версии он аккуратно откажется или предупредит.
 
 > **Android:** официальное приложение Яндекс Музыки нативное (не Electron), поэтому этот мод к нему неприменим. Модификация APK требует пересборки/подписи, ломает проверки целостности и создаёт риск блокировки аккаунта. Подробнее — [platform/android/README.txt](platform/android/README.txt).
 
@@ -38,7 +38,7 @@
 
 ### Windows
 
-1. Скачай [`YandexMusicMod-v1.2.0.zip`](https://github.com/Kus692007/yandex-music-mod/releases/download/v1.2.0/YandexMusicMod-v1.2.0.zip) (или из [Releases](https://github.com/Kus692007/yandex-music-mod/releases/latest)) и распакуй.
+1. Скачай [`YandexMusicMod-v1.3.0.zip`](https://github.com/Kus692007/yandex-music-mod/releases/download/v1.3.0/YandexMusicMod-v1.3.0.zip) (или из [Releases](https://github.com/Kus692007/yandex-music-mod/releases/latest)) и распакуй.
 2. Полностью закрой Яндекс Музыку: правый клик по иконке в трее → **«Закрыть приложение»**.
 3. Запусти **«Установить мод.bat»**.
 4. Если Windows SmartScreen предупредит (exe без подписи): **«Подробнее» → «Выполнить в любом случае»**.
@@ -51,8 +51,8 @@
 ```bash
 # 1. Закрыть Яндекс Музыку
 # 2. Распаковать архив и запустить:
-tar -xzf YandexMusicMod-linux-v1.2.0.tar.gz
-cd YandexMusicMod-linux-v1.2.0
+tar -xzf YandexMusicMod-linux-v1.3.0.tar.gz
+cd YandexMusicMod-linux-v1.3.0
 sudo ./install.sh
 ```
 
@@ -65,8 +65,8 @@ sudo ./install.sh
 Требования: macOS 12+, официальная Яндекс Музыка (universal DMG), `python3` (например, из `xcode-select --install`), права root. **Статус: экспериментально.**
 
 ```bash
-tar -xzf YandexMusicMod-macos-v1.2.0.tar.gz
-cd YandexMusicMod-macos-v1.2.0
+tar -xzf YandexMusicMod-macos-v1.3.0.tar.gz
+cd YandexMusicMod-macos-v1.3.0
 sudo ./install.sh
 ```
 
@@ -150,7 +150,7 @@ sudo YM_APP="/Applications/Яндекс Музыка.app" ./install.sh
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
 
-Создаёт `build/YandexMusicMod-v1.2.0/` и `dist/YandexMusicMod-v1.2.0.zip`.
+Создаёт `build/YandexMusicMod-v1.3.0/` и `dist/YandexMusicMod-v1.3.0.zip`.
 
 ### Linux / macOS пакеты
 
@@ -160,7 +160,7 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1
 python platform/build.py
 ```
 
-Создаёт `dist/YandexMusicMod-linux-v1.2.0.tar.gz` и `dist/YandexMusicMod-macos-v1.2.0.tar.gz`.
+Создаёт `dist/YandexMusicMod-linux-v1.3.0.tar.gz` и `dist/YandexMusicMod-macos-v1.3.0.tar.gz`.
 
 Структура репозитория:
 
@@ -181,9 +181,9 @@ package/
   backgrounds/        встроенный фон default.jpg
   Установить мод.bat  запуск установщика Windows
 dist/
-  YandexMusicMod-v1.2.0.zip
-  YandexMusicMod-linux-v1.2.0.tar.gz
-  YandexMusicMod-macos-v1.2.0.tar.gz
+  YandexMusicMod-v1.3.0.zip
+  YandexMusicMod-linux-v1.3.0.tar.gz
+  YandexMusicMod-macos-v1.3.0.tar.gz
 docs/                  скриншоты
 build.ps1              сборка Windows
 ```

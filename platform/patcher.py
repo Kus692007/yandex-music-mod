@@ -20,8 +20,8 @@ import subprocess
 import sys
 from pathlib import Path
 
-MOD_VERSION = "1.2.0"
-MARKER_START = "/* YM-MOD START v1.2.0 */"
+MOD_VERSION = "1.3.0"
+MARKER_START = "/* YM-MOD START v1.3.0 */"
 MARKER_END = "/* YM-MOD END */"
 ANY_MARKER = "/* YM-MOD START"
 PACKAGE_DIR = Path(__file__).resolve().parent

@@ -35,8 +35,8 @@ class AsarArchive
 
 static class Program
 {
-    const string ModVersion = "1.2.0";
-    const string MarkerStart = "/* YM-MOD START v1.2.0 */";
+    const string ModVersion = "1.3.0";
+    const string MarkerStart = "/* YM-MOD START v1.3.0 */";
     const string MarkerEnd = "/* YM-MOD END */";
     const string AnyModMarker = "/* YM-MOD START";
     const string AsarEntryPrefix = "{\"file\":\"resources\\\\app.asar\",\"alg\":\"SHA256\",\"value\":\"";
